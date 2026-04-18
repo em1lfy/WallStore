@@ -1,0 +1,21 @@
+﻿<Window x:Class="WallStore.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WallStore"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="370"/>
+        </Grid.RowDefinitions>
+        <Rectangle Fill="#BBD9B2">
+        </Rectangle>
+        <Image Source="C:\Users\Student22_2\942\WallStore\WallStore\Image\Наш декор.png" HorizontalAlignment="Left" Margin="10"> 
+        </Image>
+        <TextBlock x:Name="TitleTb" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" FontFamily="Gabriola"> Наш декор</TextBlock>
+        <Frame Grid.Row="1" x:Name="MainFrame"> </Frame>
+    </Grid>
+</Window>
